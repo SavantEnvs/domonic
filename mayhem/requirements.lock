@@ -1,0 +1,21 @@
+# Exact versions for mayhem/build.sh's wheelhouse (resolved against requirements.txt on 2026-12-29).
+atheris==3.1.0
+pytest==9.2.0
+beautifulsoup4==4.15.0
+elementpath==5.1.4
+python-dateutil==4.0.0
+requests==2.34.2
+urllib3==2.8.1
+html5lib==1.1
+certifi==2026.11.20
+charset-normalizer==3.5.3
+idna==3.22
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+pygments==2.21.1
+six==1.17.0
+soupsieve==4.1.6
+typing-extensions==4.16.0
+tzdata==2026.6
+webencodings==0.6.1

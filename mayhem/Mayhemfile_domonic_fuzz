@@ -1,0 +1,11 @@
+project: savantenvs/domonic
+target: domonic_fuzz
+
+cmds:
+  - cmd: /mayhem/domonic_fuzz
+    libfuzzer: true
+    timeout: 20
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/domonic_fuzz/testsuite

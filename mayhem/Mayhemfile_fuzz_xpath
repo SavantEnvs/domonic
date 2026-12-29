@@ -1,0 +1,11 @@
+project: savantenvs/domonic
+target: fuzz_xpath
+
+cmds:
+  - cmd: /mayhem/fuzz_xpath
+    libfuzzer: true
+    timeout: 20
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_xpath/testsuite
